@@ -1,9 +1,9 @@
 {
   "name": "@fairco.in/core",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "FairCoin protocol primitives: HD wallets, transactions, P2PKH + P2SH multisig scripts, address encoding. Pure TypeScript, no React Native.",
   "author": "FairCoin <dev@fairco.in>",
-  "license": "AGPL-3.0-only",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -17,7 +17,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD-PARTY-NOTICES"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
