@@ -30,4 +30,4 @@ const account = deriveAddress(seed, MAINNET, 0, 0, 0);
 
 ## License
 
-MIT
+This package is licensed under the Breathe License, Version 1.0. See [LICENSE](LICENSE) for the full terms. Third-party notices are in [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
